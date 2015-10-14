@@ -23,11 +23,11 @@ See `XINT_I.H`
 
   Parameters are u32; `XIntc_EnableIntr()` is a macro 
 
-3. What is the purpose of XIN_IAR_OFFSET?
+3. What is the purpose of `XIN_IAR_OFFSET`?
 
    Interrupt Acknowledge Register
 
-4. What service do you think that the macro Xil_Out32 performs? Can you find where this function is defined?
+4. What service do you think that the macro `Xil_Out32` performs? Can you find where this function is defined?
 
    `xil_io.h`; perform an output operation for a 32-bit memory location by writing the specified value to the specified address.
 
