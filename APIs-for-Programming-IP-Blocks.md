@@ -15,9 +15,9 @@ Also, look at the xparameters.h file that is contained in the following director
 
 1. What does `XGpio_WriteReg()` do? What functions call it? Is it a function or a macro?
 
-`XGpio_SetDataDirection()` and `XGpio_DiscreteWrite()`   
-Function is a macro: `XGpio_Out32((BaseAddress) + (RegOffset), (u32)(Data))`   
-See `XINT_I.H`   
+   `XGpio_SetDataDirection()` and `XGpio_DiscreteWrite()`   
+   Function is a macro: `XGpio_Out32((BaseAddress) + (RegOffset), (u32)(Data))`   
+   See `XINT_I.H`   
 
 2. XIntc_EnableIntr() accepts two parameters: BaseAddress and EnableMask. What are these parameters? Is it a function or a macro?
 
