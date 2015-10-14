@@ -2,13 +2,15 @@
 
 ### Reading
 
-Read through the following files that are #include'd in the skeleton file that I gave you:
+Xilinx Material
 
-xgpio.h, xgpio_l.h, xgpio.c
-xintc_l.h
-These files are located in the the following directory: hello_world_bsp_0/microblaze_0/libsrc
-
-Also, look at the xparameters.h file that is contained in the following directory: hello_world_bsp_0/microblaze_0/include
+* xgpio.h
+* xgpio_l.h
+* xgpio.c
+* xintc_l.h   
+(located in hello_world_bsp_0/microblaze_0/libsrc)
+* xparameters.h    
+(located in hello_world_bsp_0/microblaze_0/include)
 
 
 ### Q&A
