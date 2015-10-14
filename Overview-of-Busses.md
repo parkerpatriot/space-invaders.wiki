@@ -24,7 +24,7 @@
 
 4. _Why were peripheral-independent busses like AGP IDE, and SCSI developed?_
 
-   High-speed data transfers
+   Peripherals were outpacing bus speeds and there was a need for new high-speed buy standards.
 
 5. _How does an internal bus differ from an external bus?_
 
