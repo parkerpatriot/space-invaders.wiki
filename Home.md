@@ -1,5 +1,6 @@
 # ECEN 427 Wiki
 ---
+By James Parker & Parker Lusk
 
 This wiki contains the answers to various questions concerning background readings and documentation relevant to creating Space Invaders on the MicroBlaze processor.
 
