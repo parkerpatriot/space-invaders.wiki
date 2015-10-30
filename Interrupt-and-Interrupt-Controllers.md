@@ -1,7 +1,10 @@
-# Interrupt Controller, Fixed Interval Timer and GPIO, and Microblaze Interrupts
+# Interrupt and Interrupt Controllers
+#### Interrupt Controller, Fixed Interval Timer and GPIO, and Microblaze Interrupts
 
 ***
 
+
+### Study Questions & Answers
 
 1. _What C functions do you use to enable/disable interrupts for the Microblaze?_
 
