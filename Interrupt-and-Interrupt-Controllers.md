@@ -13,7 +13,7 @@
 
 2. _What C function do you invoke to register an interrupt routine with the Microblaze?_   
 
-   `void microblaze_register_handler(XInterrupt Handler Handler, void *DataPtr)`   
+   `void microblaze_register_handler(XInterrupt Handler Handler, void *DataPtr)`  
 
 3. _Name one of the registers used to enable interrupts on the GPIO block._   
 
