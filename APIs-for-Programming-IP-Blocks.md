@@ -13,7 +13,7 @@ Xilinx Material
 (located in hello_world_bsp_0/microblaze_0/include)
 
 
-### Q&A
+### Study Questions & Answers
 
 1. What does `XGpio_WriteReg()` do? What functions call it? Is it a function or a macro?
 
