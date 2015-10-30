@@ -2,7 +2,12 @@
 
 ***
 
+### Resources
+
 Documentation: [AXI Lite IFIP](http://ee427plblabs.groups.et.byu.net/wiki/lib/exe/fetch.php?media=axi_lite_ipif_ds765.pdf)
+
+
+### Study Questions & Answers
 
 1. _What is the purpose of the IPIF?_   
 
