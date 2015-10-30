@@ -3,6 +3,9 @@
 
 ***
 
+### Resources
+
+![](http://ee427plblabs.groups.et.byu.net/wiki/lib/exe/fetch.php?w=800&tok=2df2d5&media=lab1systemdiagram.jpg)
 
 ### Study Questions & Answers
 
