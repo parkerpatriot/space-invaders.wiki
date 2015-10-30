@@ -70,7 +70,7 @@
 
    Port-mapped I/O often uses a special class of CPU instructions designed specifically for performing I/O, such as the in and out instructions found on microprocessors based on the x86 and x86-64 architectures. In other words, it uses a different addressing scheme and utilizes a specialized instruction set.
 
-From software perspective, slight disadvantage because more instructions are required to accomplish the same task. e.g., if we wanted to test one bit on  a memory mapped port, there is a singly instruction to test a bit in memory, but for ports we must read the data into a register then test the bit.   
+   From software perspective, slight disadvantage because more instructions are required to accomplish the same task. e.g., if we wanted to test one bit on  a memory mapped port, there is a singly instruction to test a bit in memory, but for ports we must read the data into a register then test the bit.   
 
 15. _Name one benefit of memory-mapped I/O?_
 
