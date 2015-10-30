@@ -64,14 +64,18 @@
 
    Memory locations which constitute the communication lines with a particular I/O device. In other words, the CPU uses the same address bus to address the I/O devices.
 
+
+
 14. _What is port-mapped I/O?_
 
    Port-mapped I/O often uses a special class of CPU instructions designed specifically for performing I/O, such as the in and out instructions found on microprocessors based on the x86 and x86-64 architectures. In other words, it uses a different addressing scheme and utilizes a specialized instruction set.
 
+From software perspective, slight disadvantage because more instructions are required to accomplish the same task. e.g., if we wanted to test one bit on  a memory mapped port, there is a singly instruction to test a bit in memory, but for ports we must read the data into a register then test the bit.   
+
 15. _Name one benefit of memory-mapped I/O?_
 
-   The processor architecture can remain the same, allowing it to operate faster, unencumbered by a special I/O instruction set.
+   The processor architecture can remain the same, allowing it to operate faster, unencumbered by a special I/O instruction set.   
 
 16. _What is a bus cycle?_
 
-    The bus cycle is the cycle or time required to make a single read or write transaction between the cpu and the external memory.
+    The bus cycle is the cycle or time required to make a single read or write transaction between the cpu and the external memory.   
