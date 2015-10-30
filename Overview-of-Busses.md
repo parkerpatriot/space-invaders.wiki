@@ -1,11 +1,11 @@
 # Overview of Busses
 
-### Reading
+### Resources
 
 1. [[Wiki Entry for Bus | http://ee427plblabs.groups.et.byu.net/wiki/lib/exe/fetch.php?hash=d49919&media=http%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBus_%28computing%29]]
 1. [[http://en.wikipedia.org/wiki/Memory-mapped_I/O]]
 
-### Q&A
+### Study Questions & Answers
 
 1.  _Early computer systems usually had 2 busses, one for memory, one for peripherals. True or false?_
 
