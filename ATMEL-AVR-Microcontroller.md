@@ -1,14 +1,14 @@
 # ATMEL AVR Microcontroller
 ---
 
-## Resources
+### Resources
 
 [Atmel AVR (Wiki article)](https://en.wikipedia.org/wiki/Atmel_AVR)   
 [Atmel 8-bit AVR Microcontroller: pages 1-23](http://ee427plblabs.groups.et.byu.net/wiki/lib/exe/fetch.php?media=doc2466.pdf)
 
-## Study Questions & Answers
+### Study Questions & Answers
 
-### Study Questions (mostly from the web page):
+#### Study Questions (mostly from the web page):
 
 1. _What is contained in the address space?_  
    The data address space consists of the register file, I/O registers, and SRAM.
@@ -39,7 +39,7 @@
 1. _What are typical clock rates for AVR processors?_   
    The AVR line can normally support clock speeds from 0 to 20 MHz, with some devices reaching 32 MHz.
 
-### Study Questions (from the ATmega16L data-sheet):
+#### Study Questions (from the ATmega16L data-sheet):
 
 1. _What is a “Harvard” architecture (look this up on Wikipedia for additional information)_   
    Program and data are stored in separate physical memory systems that appear in different address spaces, but having the ability to read data items from program memory using special instructions.
