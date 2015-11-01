@@ -23,27 +23,34 @@
 
 1. _What limitations are there to the approach taken by the MicroBlaze? For example, most processors allow the interrupt handler to be interrupted by a high-priority interrupt. Does the microblaze support this?_ 
 
-   It only supports it if it is wired to enable different peripherals to cause interrupts.
+   It only supports it if it is wired to enable different peripherals to cause interrupts.   
 
 1. _After reading this documentation and based upon your experience with Lab 2, what do you think these function do: `microblaze_enable_interrupts()`, `microblaze_disable_interrupts()`, `microblaze_register_handler()`? Be specific, try to figure out exactly what they do._ 
 
-   The enable and disable interrupts set/reset bit 30 (IE) of the MSR. The register handler places a function handle (address) in the interrupt vector table.
+   The enable and disable interrupts set/reset bit 30 (IE) of the MSR. The register handler places a function handle (address) in the interrupt vector table.   
 
 Answer the following questions after carefully reading the reading assignment:  
 
 1. _Do you need to disable microblaze interrupts in your interrupt handler?_   
 
-   No
+   No   
 
 1. _Do you need to re-enable microblaze interrupts in your interrupt handler?_    
 
-   No
+   No   
 
 1. _If you are worried about handling a very high priority interrupt, should you re-enable interrupts in your interrupt handler?_   
 
-   Yes
+   Yes   
 
-1. Do you need to enable interrupts at all? Yes
-1. Are there advantages to the way that the microblaze handles interrupts? If so, what are they? 
-1. This prevents long lockouts of other (possibly higher priority) interrupts
-1. Are there disadvantages to the way that the microblaze handles interrupts? If so, what are they? Handlers have to be short, most of the work is left to the application
+1. Do you need to enable interrupts at all?   
+
+   Yes   
+
+1. _Are there advantages to the way that the MicroBlaze handles interrupts? If so, what are they?_  
+ 
+   Architectural simplicity; no need to support nesting.  
+
+1. Are there disadvantages to the way that the MicroBlaze handles interrupts? If so, what are they? 
+
+   All interrupts have equal priority.
