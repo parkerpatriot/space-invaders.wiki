@@ -23,7 +23,7 @@
 1. _What is register-indirect with post increment addressing. Is it useful? Is it necessary?_   
 
    This uses the address register as the effective address but then increments the value in the address register.   
-   EA = (An), (An) ← (An) + N
+   EA = [An], [An] ← [An] + N
 
 1. _What are the supported data types? What does it mean when a processor “supports” a data type?_   
 
@@ -106,11 +106,42 @@ are valid whenever AS (Address Strobe) is active.
 
    ![](https://upload.wikimedia.org/wikipedia/en/8/82/WiredOR.JPG)
 
-1. _What is fully asynchronous operation? What is the key idea?_
-1. _What is pseudo-synchronous operation? (5.7)_
-1. _What is fully synchronous operation? (5.8)_
-1. _Does fully asynchronous operation provide the best possible performance?_
-1. _In Figure 5-37, Input Synchronizers are shown. Why did the designers of the 68000 include them?_
-1. _What does it mean when it says “no defined phase relationship to the CPU clock”?_
-1. _What does item 31 in the table on 10-25 refer to, in plain English?_
-1. _When does the 68000 recognize a bus error?_
+1. _What is fully asynchronous operation? What is the key idea?_   
+
+   The designer of a fully asynchronous system can make no assumptions about address setup time, which could be used to improve performance. With the system clock frequency known, the slave device can be designed to decode the address bus before recognizing an address strobe.
+
+1. _What is pseudo-synchronous operation? (5.7)_   
+
+   A device can use a clock at the same frequency as the system clock (e.g., 8, 10, or 12.5, 16, and 20MHz), but without a defined phase relationship to the system clock. This mode of operation is pseudo-asynchronous; it increases performance by observing timing parameters related to the system clock frequency without being completely synchronous with that clock. A memory array designed to operate with a particular frequency processor but not driven by the processor clock is a common example of a pseudo-asynchronous device.
+
+1. _What is fully synchronous operation? (5.8)_   
+
+   In some systems, external devices use the system clock to generate DTACK and other asynchronous input signals. This synchronous operation provides a closely coupled design with maximum performance, appropriate for frequently accessed parts of the system. For example, memory can operate in the synchronous mode, but peripheral devices operate asynchronously. For a synchronous device, the designer uses explicit timing information. These specifications define the state of all bus signals relative to a specific state of the processor clock.
+
+1. _Does fully asynchronous operation provide the best possible performance?_   
+
+   Yes.
+
+1. _In Figure 5-37, Input Synchronizers are shown. Why did the designers of the 68000 include them?_   
+
+   These latches quickly resolve a marginal signal into a valid state.
+
+1. _What does it mean when it says “no defined phase relationship to the CPU clock”?_   
+
+   In other words, the peripheral clock has no benefit of being related to the CPU clock by a simple phase difference -- they are completely different clocks.
+
+1. _What does item 31 in the table on 10-25 refer to, in plain English?_    
+
+   The setup time from when DTACK is asserted until the data on the bus is valid.
+
+1. _When does the 68000 recognize a bus error?_   
+
+   This input signal indicates a problem in the current bus cycle. The problem may be the
+following:
+   1. No response from a device.   
+   2. No interrupt vector number returned.   
+   3. An illegal access request rejected by a memory management unit.   
+   4. Some other application-dependent error.   
+
+   Either the processor retries the bus cycle or performs exception processing, as
+determined by interaction between the bus error signal and the halt signal.
