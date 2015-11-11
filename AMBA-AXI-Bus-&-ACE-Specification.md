@@ -67,9 +67,9 @@
 
    True; **BREADY**
 
-1. _(T or F) The source can wait for the **READY** signal before asserting VALID._   
+1. _(T or F) The source can wait for the **READY** signal before asserting **VALID**._   
 
-   False; a source is not permitted to wait until **READY** is asserted before asserting VALID.
+   False; a source is not permitted to wait until **READY** is asserted before asserting **VALID**.
 
 1. _(T or F) The source can assert the **READY** signal before a **VALID** signal arrives._   
 
