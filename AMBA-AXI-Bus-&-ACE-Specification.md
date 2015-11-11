@@ -47,11 +47,11 @@
     * a trade-off between cycles of latency and maximum frequency of operation
     * a direct, fast connection between a processor and high performance memory, but to use simple register slices to isolate a longer path to less performance critical peripherals.
 
-1. _Why is it important that reset deassertion occur on the rising edge of ACLK?_   
+1. _Why is it important that reset deassertion occur on the rising edge of **ACLK**?_   
 
    To keep the signals dependent on **RESETn** synchronous. Flip-flops must have time to stabilize before sampling on the next clock edge. For instance, **ARVALID**, **AWVALID**, or **WVALID**, require at least one clock cycle after **RESETn** has been deasserted before they can be driven HIGH.
 
-1. _All 5 channels use the same VALID/READY handshake process. Please explain exactly when the handshake occurs._   
+1. _All 5 channels use the same **VALID**/**READY** handshake process. Please explain exactly when the handshake occurs._   
 
    The source presents the data and asserts **VALID**. The destination then asserts **READY**. Transfer occurs only when both the **VALID** and **READY** signals are HIGH. Once **VALID** is asserted it must remain asserted until the handshake occurs, at a rising clock edge at which **VALID** and **READY** are both asserted.
 
