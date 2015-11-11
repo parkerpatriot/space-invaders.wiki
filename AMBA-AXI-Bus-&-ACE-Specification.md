@@ -49,13 +49,15 @@
 
 1. _Why is it important that reset deassertion occur on the rising edge of ACLK?_   
 
-   To keep the signals dependent on **RESETn** synchronous. **ARVALID**, **AWVALID**, or **WVALID**, require at least one clock cycle after **RESETn** has been deasserted before they can be driven HIGH .
+   To keep the signals dependent on **RESETn** synchronous. Flip-flops must have time to stabilize before sampling on the next clock edge. For instance, **ARVALID**, **AWVALID**, or **WVALID**, require at least one clock cycle after **RESETn** has been deasserted before they can be driven HIGH.
 
 1. _All 5 channels use the same VALID/READY handshake process. Please explain exactly when the handshake occurs._   
 
    The source presents the data and asserts **VALID**. The destination then asserts **READY**. Transfer occurs only when both the **VALID** and **READY** signals are HIGH. Once **VALID** is asserted it must remain asserted until the handshake occurs, at a rising clock edge at which **VALID** and **READY** are both asserted.
 
-   **Q: On master and slave interfaces there must be no combinatorial paths between input and output signals. Why?**
+1. _On master and slave interfaces there must be no combinatorial paths between input and output signals. Why?_   
+
+   Due to synchronous requirements. **READY** and **VALID** cannot overlap at odd times.
 
 1. _(T or F) A slave can assert a **VALID** signal._   
 
