@@ -35,7 +35,7 @@
 
 1. _(T or F) AXI supports multiple address and data busses._   
 
-   True.
+   False.
 
 1. _(T or F) AXI channels are bidirectional._   
 
@@ -49,26 +49,61 @@
 
 1. _Why is it important that reset deassertion occur on the rising edge of ACLK?_   
 
-   To keep the signals dependent on RESETn synchronous. ARVALID, AWVALID, or WVALID, require at least one clock cycle after RESETn has been deasserted before they can be driven HIGH .
+   To keep the signals dependent on **RESETn** synchronous. **ARVALID**, **AWVALID**, or **WVALID**, require at least one clock cycle after **RESETn** has been deasserted before they can be driven HIGH .
 
 1. _All 5 channels use the same VALID/READY handshake process. Please explain exactly when the handshake occurs._   
 
-   
+   The source presents the data and asserts **VALID**. The destination then asserts **READY**. Transfer occurs only when both the **VALID** and **READY** signals are HIGH. Once **VALID** is asserted it must remain asserted until the handshake occurs, at a rising clock edge at which **VALID** and **READY** are both asserted.
 
    **Q: On master and slave interfaces there must be no combinatorial paths between input and output signals. Why?**
 
-1. (T or F) A slave can assert a VALID signal.
-1. (T or F) A master can assert a READY signal.
-1. (T or F) The source can wait for the READY signal before asserting VALID.
-1. (T or F) The source can assert the READY signal before a VALID signal arrives.
-1. Who (Master or Slave) sources AWVALID?
-1. Who (Master or Slave) sources RVALID?
-1. Who (Master or Slave) sources ARREADY?
-1. How many channels are involved in every read operation?
-1. How many channels are involved in every write operation?
-1. (T or F) The master can wait for the slave to assert ARREADY before asserting ARVALID.
-1. (T or F) The slave can wait for ARVALID to be asserted before it asserts ARREADY.
-1. Name the signals involved in the handshake for the Read Data Channel.
+1. _(T or F) A slave can assert a **VALID** signal._   
+
+   True; **BVALID**
+
+1. _(T or F) A master can assert a **READY** signal._   
+
+   True; **BREADY**
+
+1. _(T or F) The source can wait for the **READY** signal before asserting VALID._   
+
+   False; a source is not permitted to wait until **READY** is asserted before asserting VALID.
+
+1. _(T or F) The source can assert the **READY** signal before a **VALID** signal arrives._   
+
+   False
+
+1. _Who (Master or Slave) sources **AWVALID**?_   
+
+   Master
+
+1. _Who (Master or Slave) sources **RVALID**?_   
+
+    Slave
+
+1. _Who (Master or Slave) sources **ARREADY**?_    
+
+    Slave
+
+1. _How many channels are involved in every read operation?_    
+
+   2 channels
+
+1. _How many channels are involved in every write operation?_    
+
+   3 channels
+
+1. _(T or F) The master can wait for the slave to assert **ARREADY** before asserting **ARVALID**._   
+
+   False
+
+1. _(T or F) The slave can wait for **ARVALID** to be asserted before it asserts **ARREADY**._    
+
+   True
+
+1. _Name the signals involved in the handshake for the Read Data Channel._   
+
+   **RREADY**, **RVALID**, **RLAST**
 
 These are extra questions that can be ignored for the quiz but we may discuss them if we have time
 
