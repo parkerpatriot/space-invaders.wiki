@@ -24,11 +24,11 @@
 
 1. _What values are possible for ARSIZE if you want to read 128 bytes over multiple transactions (think about it, what is the difference between a transfer and a transaction)? Assume that the data read bus is 1024 wires wide._   
 
-    0b000 - 0b111
+    0b000 - 0b011 (except 0b111 -- that would be one transaction)
 
 1. _What limits the maximum number of bytes that can be transferred in a beat?_    
 
-   The bus size
+   The data bus size
 
 1. _Explain the difference between a FIXED and INCR burst type._   
    
@@ -53,6 +53,8 @@
 1. _Explain how byte invariance works in your own words._    
 
    Data is written to memory exactly as it is passed on the bus.
+
+   Byte lane 0 is bits 0-7 (also the lowest address)
 
 1. For a fixed-width, 32-bit, little-endian slave, connected to a 32-bit bus, how should the byte lanes be connected to the slave?
 
