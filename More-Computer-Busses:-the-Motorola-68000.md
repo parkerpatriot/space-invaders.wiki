@@ -32,7 +32,7 @@
 
 1. _What endian is the 68000?_   
 
-   Little endian -- high byte is stored in high address
+   Big endian -- high byte is stored in low address
 
 1. _Looking at Table 3-4, Read/Write is listed as HI-Z in some situations. Why?_   
 
