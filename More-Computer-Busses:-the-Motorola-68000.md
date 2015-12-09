@@ -10,7 +10,7 @@
 
 1. _How many address registers are there? How wide are they?_   
 
-   8 (including the USP), 32 bit registers;
+   7 (including the USP), 32 bit registers;
 
 1. _Name some differences between data and address registers._
 
