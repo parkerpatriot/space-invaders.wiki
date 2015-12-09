@@ -120,7 +120,7 @@ are valid whenever AS (Address Strobe) is active.
 
 1. _Does fully asynchronous operation provide the best possible performance?_   
 
-   Yes.
+   No; fully synchronous.
 
 1. _In Figure 5-37, Input Synchronizers are shown. Why did the designers of the 68000 include them?_   
 
